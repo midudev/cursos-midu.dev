@@ -8,6 +8,6 @@
     "comprobar": "node scripts/comprobar.mjs"
   },
   "engines": {
-    "node": ">=21.7"
+    "node": ">=24.0.0"
   }
 }
