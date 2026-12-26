@@ -1,0 +1,24 @@
+{
+  "name": "curso-react-19.3",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "ssr": "node ssr/server.js",
+    "build": "vite build",
+    "lint": "bun lint --no-script",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dompurify": "3.5.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "vite": "8.4.3"
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preload" href="/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/GeistPixel-Square.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- 👇 Esta cabecera CSP activa Trusted Types. Solo Chrome/Edge la soportan (2026). -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="require-trusted-types-for 'script'; trusted-types curso-react dompurify vite default"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Trusted Types · React 19.3</title>
+    <meta name="description" content="Prueba cómo React 19.3 inserta HTML validado por DOMPurify con una política de Trusted Types y una CSP activa." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/lessons/06-trusted-types/main.jsx"></script>
+  </body>
+</html>

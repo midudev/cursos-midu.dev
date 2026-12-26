@@ -1,0 +1,20 @@
+/* Duración/easing común para todas las view transitions de esta lección */
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 250ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Las "View Transition Classes" que pasamos en enter={{...}} / exit={{...}} */
+::view-transition-new(.from-right) { --offset: 100%;  animation-name: slide-in; }
+::view-transition-new(.from-left)  { --offset: -100%; animation-name: slide-in; }
+::view-transition-old(.to-right)   { --offset: 100%;  animation-name: slide-out; }
+::view-transition-old(.to-left)    { --offset: -100%; animation-name: slide-out; }
+
+@keyframes slide-in {
+  from { transform: translateX(var(--offset)); opacity: 0; }
+}
+
+@keyframes slide-out {
+  to { transform: translateX(var(--offset)); opacity: 0; }
+}
